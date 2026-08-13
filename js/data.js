@@ -1,48 +1,75 @@
-// O fallback permite abrir index.html diretamente, sem servidor local.
-// Em um servidor, o arquivo data/pessoas.csv tem prioridade.
-const fallback = `nome,corDoCabelo,faixaAltura,sala,salaEm2025,empresa,usaOculos,tamanhoCabelo
-Ana Beatriz,Preto,Alta,ADS 3A,ADS 2A,TechNova,Sim,Longo
-Bruno Lima,Castanho,Média,ADS 3A,ADS 2B,CodeLabs,Não,Curto
-Camila Souza,Loiro,Baixa,ADS 3B,ADS 2A,InovaCorp,Sim,Longo
-Diego Alves,Preto,Alta,ADS 3B,ADS 2B,ByteWorks,Não,Curto
-Elisa Martins,Ruivo,Média,ADS 3A,ADS 2A,CloudNine,Não,Médio
-Felipe Costa,Castanho,Alta,ADS 3B,ADS 2B,TechNova,Sim,Curto
-Gabriela Rocha,Preto,Baixa,ADS 3A,ADS 2A,CodeLabs,Sim,Médio
-Henrique Melo,Loiro,Média,ADS 3B,ADS 2B,InovaCorp,Não,Curto
-Isabela Freitas,Castanho,Alta,ADS 3A,ADS 2A,ByteWorks,Sim,Longo
-João Pedro,Preto,Média,ADS 3B,ADS 2B,CloudNine,Não,Curto
-Karina Dias,Ruivo,Baixa,ADS 3A,ADS 2A,TechNova,Sim,Longo
-Lucas Nunes,Castanho,Alta,ADS 3B,ADS 2B,CodeLabs,Não,Médio`;
+const PERSON_FIELDS = [
+  { key: 'corDoCabelo', label: 'CABELO' },
+  { key: 'faixaAltura', label: 'ALTURA' },
+  { key: 'sala', label: 'SALA' },
+  { key: 'salaEm2025', label: 'SALA 2025' },
+  { key: 'empresa', label: 'EMPRESA' },
+  { key: 'usaOculos', label: 'ÓCULOS' },
+  { key: 'tamanhoCabelo', label: 'TAM. CABELO' },
+];
 
-function parse(raw) {
-  const [head, ...rows] = raw.trim().split(/\r?\n/);
-  const keys = head.split(',');
-  return rows.map(row => Object.fromEntries(keys.map((key, i) => [key, row.split(',')[i]?.trim()])));
+function parseCsv(text) {
+  const rows = [];
+  let row = [];
+  let cell = '';
+  let quoted = false;
+
+  for (let index = 0; index < text.length; index += 1) {
+    const char = text[index];
+    const next = text[index + 1];
+
+    if (char === '"' && quoted && next === '"') {
+      cell += '"';
+      index += 1;
+    } else if (char === '"') {
+      quoted = !quoted;
+    } else if (char === ',' && !quoted) {
+      row.push(cell.trim());
+      cell = '';
+    } else if ((char === '\n' || char === '\r') && !quoted) {
+      if (char === '\r' && next === '\n') index += 1;
+      row.push(cell.trim());
+      if (row.some(Boolean)) rows.push(row);
+      row = [];
+      cell = '';
+    } else {
+      cell += char;
+    }
+  }
+
+  if (cell || row.length) {
+    row.push(cell.trim());
+    rows.push(row);
+  }
+
+  const [headers, ...values] = rows;
+  if (!headers?.includes('nome')) throw new Error('O CSV precisa ter a coluna "nome".');
+
+  return values.map(columns => Object.fromEntries(
+    headers.map((header, index) => [header, columns[index] ?? '']),
+  ));
+}
+
+function validatePeople(records) {
+  const valid = records.filter(person => person.nome?.trim());
+  if (!valid.length) throw new Error('Nenhuma pessoa válida foi encontrada.');
+  return valid;
 }
 
 async function loadPeople() {
-  try {
-    const response = await fetch('./data/pessoas.csv');
-    if (!response.ok) throw new Error('CSV indisponível');
-    return parse(await response.text());
-  } catch {
-    return parse(fallback);
+  if (window.location.protocol !== 'file:') {
+    try {
+      const response = await fetch('./data/pessoas.csv', { cache: 'no-store' });
+      if (!response.ok) throw new Error(`Erro HTTP ${response.status}`);
+      return validatePeople(parseCsv(await response.text()));
+    } catch (error) {
+      console.warn('Não foi possível ler o CSV; usando a cópia offline.', error);
+    }
   }
+
+  return validatePeople(window.PEOPLE_DATA ?? []);
 }
 
-function questionsFor(people) {
-  return Object.keys(people[0] || {})
-    .filter(key => !['nome', 'foto'].includes(key))
-    .flatMap(key => [...new Set(people.map(person => person[key]).filter(Boolean))]
-      .map(value => ({ key, value, label: label(key, value) })));
-}
-
-function label(key, value) {
-  if (key === 'usaOculos') return 'Usa óculos?';
-  if (key === 'tamanhoCabelo' || key === 'corDoCabelo') return `Tem cabelo ${value.toLowerCase()}?`;
-  if (key === 'faixaAltura') return `É de altura ${value.toLowerCase()}?`;
-  if (key === 'sala') return `Está na ${value}?`;
-  if (key === 'salaEm2025') return `Estava na ${value} em 2025?`;
-  if (key === 'empresa') return `Trabalha na ${value}?`;
-  return `Possui ${key}: ${value}?`;
+function visibleFields(records) {
+  return PERSON_FIELDS.filter(field => records.some(person => person[field.key]?.trim()));
 }

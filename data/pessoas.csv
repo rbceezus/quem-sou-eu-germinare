@@ -1,13 +1,129 @@
-nome,corDoCabelo,faixaAltura,sala,salaEm2025,empresa,usaOculos,tamanhoCabelo
-Ana Beatriz,Preto,Alta,ADS 3A,ADS 2A,TechNova,Sim,Longo
-Bruno Lima,Castanho,Média,ADS 3A,ADS 2B,CodeLabs,Não,Curto
-Camila Souza,Loiro,Baixa,ADS 3B,ADS 2A,InovaCorp,Sim,Longo
-Diego Alves,Preto,Alta,ADS 3B,ADS 2B,ByteWorks,Não,Curto
-Elisa Martins,Ruivo,Média,ADS 3A,ADS 2A,CloudNine,Não,Médio
-Felipe Costa,Castanho,Alta,ADS 3B,ADS 2B,TechNova,Sim,Curto
-Gabriela Rocha,Preto,Baixa,ADS 3A,ADS 2A,CodeLabs,Sim,Médio
-Henrique Melo,Loiro,Média,ADS 3B,ADS 2B,InovaCorp,Não,Curto
-Isabela Freitas,Castanho,Alta,ADS 3A,ADS 2A,ByteWorks,Sim,Longo
-João Pedro,Preto,Média,ADS 3B,ADS 2B,CloudNine,Não,Curto
-Karina Dias,Ruivo,Baixa,ADS 3A,ADS 2A,TechNova,Sim,Longo
-Lucas Nunes,Castanho,Alta,ADS 3B,ADS 2B,CodeLabs,Não,Médio
+nome,corDoCabelo,faixaAltura,sala,salaEm2025,empresa,usaOculos,tamanhoCabelo,foto
+Alisson Alves,,,,,,,,assetsfull/alisson-alves.png
+Allana Abrego,,,,,,,,assetsfull/allana-abrego.png
+Arthur Formigoni,,,,,,,,assetsfull/arthur-formigoni.png
+Bea Marioti,,,,,,,,assetsfull/bea-marioti.png
+Bia Clarindo,,,,,,,,assetsfull/bia-clarindo.png
+Bonini,,,,,,,,assetsfull/bonini.png
+Brenda Soriano,,,,,,,,assetsfull/brenda-soriano.png
+Breno Silva,,,,,,,,assetsfull/breno-silva.png
+Bruna Cardoso,,,,,,,,assetsfull/bruna-cardoso.png
+Bruna Salla,,,,,,,,assetsfull/bruna-salla.png
+Bruno Guedes,,,,,,,,assetsfull/bruno-guedes.png
+Bruno Urias,,,,,,,,assetsfull/bruno-urias.png
+Cadu Perrud,,,,,,,,assetsfull/cadu-perrud.png
+Caio Oliveira,,,,,,,,assetsfull/caio-oliveira.png
+Camilla Moreno,,,,,,,,assetsfull/camilla-moreno.png
+Carol Tiemy,,,,,,,,assetsfull/carol-tiemy.png
+Clara Bartolini,,,,,,,,assetsfull/clara-bartolini.png
+Cyntia Rios,,,,,,,,assetsfull/cyntia-rios.png
+Daniel Jesus,,,,,,,,assetsfull/daniel-jesus.png
+Daniel Liberato,,,,,,,,assetsfull/daniel-liberato.png
+Daniel Severo,,,,,,,,assetsfull/daniel-severo.png
+De Longhi,,,,,,,,assetsfull/de-longhi.png
+Diogo Barbosa,,,,,,,,assetsfull/diogo-barbosa.png
+Dmitri Kogake,,,,,,,,assetsfull/dmitri-kogake.png
+Dora Jardim,,,,,,,,assetsfull/dora-jardim.png
+Duda Araujo,,,,,,,,assetsfull/duda-araujo.png
+Duda Cacciato,,,,,,,,assetsfull/duda-cacciato.png
+Emilio Stuart,,,,,,,,assetsfull/emilio-stuart.png
+Enzo Briz,,,,,,,,assetsfull/enzo-briz.png
+Felipe Felix,,,,,,,,assetsfull/felipe-felix.png
+Fellipe Meira,,,,,,,,assetsfull/fellipe-meira.png
+Fernando Paiva,,,,,,,,assetsfull/fernando-paiva.png
+Filipi Inacio,,,,,,,,assetsfull/filipi-inacio.png
+Gabriel Bento,,,,,,,,assetsfull/gabriel-bento.png
+Gabriel Ferrari,,,,,,,,assetsfull/gabriel-ferrari.png
+Gabriel Koji,,,,,,,,assetsfull/gabriel-koji.png
+Gabriel Loureiro,,,,,,,,assetsfull/gabriel-loureiro.png
+Gabriel Martins,,,,,,,,assetsfull/gabriel-martins.png
+Gabriel Teixeira,,,,,,,,assetsfull/gabriel-teixeira.png
+Giovanna Andrade,,,,,,,,assetsfull/giovanna-andrade.png
+Giovanna Prn,,,,,,,,assetsfull/giovanna-prn.png
+Giovanni Bahia,,,,,,,,assetsfull/giovanni-bahia.png
+Giulia Galeote,,,,,,,,assetsfull/giulia-galeote.png
+Guilherme Costa,,,,,,,,assetsfull/guilherme-costa.png
+Guilherme Nacarelli,,,,,,,,assetsfull/guilherme-nacarelli.png
+Guilherme Trindade,,,,,,,,assetsfull/guilherme-trindade.png
+Gustavo Almeida,,,,,,,,assetsfull/gustavo-almeida.png
+Gustavo Munhoz,,,,,,,,assetsfull/gustavo-munhoz.png
+Halisson Amorim,,,,,,,,assetsfull/halisson-amorim.png
+Heloisa Machado,,,,,,,,assetsfull/heloisa-machado.png
+Helo Matias,,,,,,,,assetsfull/helo-matias.png
+Igor Malaquias,,,,,,,,assetsfull/igor-malaquias.png
+Isaac Maifrino,,,,,,,,assetsfull/isaac-maifrino.png
+Isabela Neu,,,,,,,,assetsfull/isabela-neu.png
+Jeff Lopes,,,,,,,,assetsfull/jeff-lopes.png
+Jeipy,,,,,,,,assetsfull/jeipy.png
+Joao Abreu,,,,,,,,assetsfull/joao-abreu.png
+Joao Camargo,,,,,,,,assetsfull/joao-camargo.png
+Joaoo Vargas,,,,,,,,assetsfull/joaoo-vargas.png
+Joas Marques,,,,,,,,assetsfull/joas-marques.png
+Joyce Santana,,,,,,,,assetsfull/joyce-santana.png
+Julia Penna,,,,,,,,assetsfull/julia-penna.png
+Julia Porfirio,,,,,,,,assetsfull/julia-porfirio.png
+Kaique Moreira,,,,,,,,assetsfull/kaique-moreira.png
+Karina Shiimoizaka,,,,,,,,assetsfull/karina-shiimoizaka.png
+Lara Drielly,,,,,,,,assetsfull/lara-drielly.png
+Laura Tavora,,,,,,,,assetsfull/laura-tavora.png
+Laura Wada,,,,,,,,assetsfull/laura-wada.png
+Lcuca Russo,,,,,,,,assetsfull/lcuca-russo.png
+Leo Lins,,,,,,,,assetsfull/leo-lins.png
+Leo Nakashima,,,,,,,,assetsfull/leo-nakashima.png
+Leticia Do Alissu,,,,,,,,assetsfull/leticia-do-alissu.png
+Levy Lemos,,,,,,,,assetsfull/levy-lemos.png
+Livia Izidorio,,,,,,,,assetsfull/livia-izidorio.png
+Livia Navarro,,,,,,,,assetsfull/livia-navarro.png
+Lorena Tavares,,,,,,,,assetsfull/lorena-tavares.png
+Lucas Graca,,,,,,,,assetsfull/lucas-graca.png
+Lucas Laurente,,,,,,,,assetsfull/lucas-laurente.png
+Lucas Taxiotti,,,,,,,,assetsfull/lucas-taxiotti.png
+Luke,,,,,,,,assetsfull/luke.png
+Maite Luiza,,,,,,,,assetsfull/maite-luiza.png
+Maju Dawla,,,,,,,,assetsfull/maju-dawla.png
+Manu Flaviano,,,,,,,,assetsfull/manu-flaviano.png
+Marcelo Barros,,,,,,,,assetsfull/marcelo-barros.png
+Mari Luna,,,,,,,,assetsfull/mari-luna.png
+Matheus Bastos,,,,,,,,assetsfull/matheus-bastos.png
+Matheus Cury,,,,,,,,assetsfull/matheus-cury.png
+Matheus Daddio,,,,,,,,assetsfull/matheus-daddio.png
+Matheus Hideki,,,,,,,,assetsfull/matheus-hideki.png
+Matheus Makita,,,,,,,,assetsfull/matheus-makita.png
+Matheus Mancini,,,,,,,,assetsfull/matheus-mancini.png
+Mayumi,,,,,,,,assetsfull/mayumi.png
+Melissa Pires,,,,,,,,assetsfull/melissa-pires.png
+Miguel Araujo,,,,,,,,assetsfull/miguel-araujo.png
+Murilo Carvalho,,,,,,,,assetsfull/murilo-carvalho.png
+Natalia Trindade,,,,,,,,assetsfull/natalia-trindade.png
+Nathan Fuchida,,,,,,,,assetsfull/nathan-fuchida.png
+Olavo Ventura,,,,,,,,assetsfull/olavo-ventura.png
+Patrick Serafin,,,,,,,,assetsfull/patrick-serafin.png
+Pedro Duarte,,,,,,,,assetsfull/pedro-duarte.png
+Pedro Eduardo,,,,,,,,assetsfull/pedro-eduardo.png
+Pedro Frossard,,,,,,,,assetsfull/pedro-frossard.png
+Pedro Leite,,,,,,,,assetsfull/pedro-leite.png
+Pedro Martins,,,,,,,,assetsfull/pedro-martins.png
+Petherson Martins,,,,,,,,assetsfull/petherson-martins.png
+Ph Falso,,,,,,,,assetsfull/ph-falso.png
+Pietro Medico,,,,,,,,assetsfull/pietro-medico.png
+Rafael Akira,,,,,,,,assetsfull/rafael-akira.png
+Rafael Cruz,,,,,,,,assetsfull/rafael-cruz.png
+Rafael Roschel,,,,,,,,assetsfull/rafael-roschel.png
+Rafa Pither,,,,,,,,assetsfull/rafa-pither.png
+Raissa Casale,,,,,,,,assetsfull/raissa-casale.png
+Raphaela Maria,,,,,,,,assetsfull/raphaela-maria.png
+Raquel Tolomei,,,,,,,,assetsfull/raquel-tolomei.png
+Rodrigo Alex,,,,,,,,assetsfull/rodrigo-alex.png
+Ruan Pelegrini,,,,,,,,assetsfull/ruan-pelegrini.png
+Ryan Lionel,,,,,,,,assetsfull/ryan-lionel.png
+Samuel Mauricio,,,,,,,,assetsfull/samuel-mauricio.png
+Sofia Rodrigues,,,,,,,,assetsfull/sofia-rodrigues.png
+Sophia Laurindo,,,,,,,,assetsfull/sophia-laurindo.png
+Sophia Ragusa,,,,,,,,assetsfull/sophia-ragusa.png
+Theo Martins,,,,,,,,assetsfull/theo-martins.png
+Thiago Gabriel,,,,,,,,assetsfull/thiago-gabriel.png
+V B,,,,,,,,assetsfull/v-b.png
+Vini Abs,,,,,,,,assetsfull/vini-abs.png
+Vitor Augusto,,,,,,,,assetsfull/vitor-augusto.png
+Vitor Maciel,,,,,,,,assetsfull/vitor-maciel.png
+Yasmin Barbosa,,,,,,,,assetsfull/yasmin-barbosa.png
